@@ -1,0 +1,43 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+secrets/
+credentials/
+.npmrc
+.pypirc
+.netrc
+.ssh/
+
+# Local business and personal data
+data/
+uploads/
+backups/
+exports/
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.sql.gz
+
+# Logs and runtime artifacts
+*.log
+logs/
+tmp/
+temp/
+coverage/
+dist/
+build/
+.cache/
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
